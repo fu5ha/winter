@@ -1,0 +1,17 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/module-list-v1.json
+
+modules:
+  - type: dnf
+    repos:
+      files:
+        - https://repo.papi-ux.com/fedora/polaris.repo
+      keys:
+        - https://repo.papi-ux.com/polaris.gpg
+    install:
+      packages:
+        - polaris
+  - type: systemd
+    user:
+      enabled:
+        - polaris.service
